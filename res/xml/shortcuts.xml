@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="new" android:icon="@drawable/ic_stat_task" android:shortcutShortLabel="@string/shortcut_new">
+        <intent android:action="com.graphium.tasks.NEW" android:targetPackage="com.graphium.tasks" android:targetClass="com.graphium.tasks.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="today" android:icon="@drawable/ic_stat_task" android:shortcutShortLabel="@string/shortcut_today">
+        <intent android:action="com.graphium.tasks.TODAY" android:targetPackage="com.graphium.tasks" android:targetClass="com.graphium.tasks.MainActivity" />
+    </shortcut>
+    <shortcut android:shortcutId="focus" android:icon="@drawable/ic_stat_task" android:shortcutShortLabel="@string/shortcut_focus">
+        <intent android:action="com.graphium.tasks.FOCUS" android:targetPackage="com.graphium.tasks" android:targetClass="com.graphium.tasks.MainActivity" />
+    </shortcut>
+</shortcuts>

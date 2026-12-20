@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tasks</string>
+    <string name="tile_label">Tasks</string>
+    <string name="widget_description">Your open tasks at a glance</string>
+    <string name="shortcut_new">New task</string>
+    <string name="shortcut_today">Today</string>
+    <string name="shortcut_focus">Focus</string>
+</resources>
